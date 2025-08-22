@@ -1,0 +1,152 @@
+## MCQ 1
+Question: What is PyTorch?
+A) A deep learning framework based on the Torch library
+B) A machine learning library written in Python
+C) A C++ interface for deep learning
+D) A natural language processing library
+Correct Answer: A
+Explanation: PyTorch is an open-source machine learning library based on the Torch library.
+
+## MCQ 2
+Question: What is PyTorch used for?
+A) Computer vision, deep learning research, and natural language processing
+B) Only computer vision
+C) Only deep learning research
+D) Only natural language processing
+Correct Answer: A
+Explanation: PyTorch is used for applications such as computer vision, deep learning research, and natural language processing.
+
+## MCQ 3
+Question: Who originally developed PyTorch?
+A) Meta AI
+B) Linux Foundation
+C) Microsoft
+D) Google
+Correct Answer: A
+Explanation: PyTorch was originally developed by Meta AI.
+
+## MCQ 4
+Question: What is the primary focus of PyTorch development?
+A) C++ interface
+B) Python interface
+C) Automatic differentiation system
+D) Tensors as intrinsic datatype
+Correct Answer: A
+Explanation: The primary focus of PyTorch development is the Python interface.
+
+## MCQ 5
+Question: What is the modified BSD license?
+A) A proprietary license
+B) A free and open-source software license
+C) A GPL license
+D) A C++ license
+Correct Answer: A
+Explanation: PyTorch is released under the modified BSD license.
+
+## MCQ 6
+Question: What is Autograd?
+A) A directed acyclic graph of a forward pass of a model
+B) A backward pass of a model
+C) A tensor as intrinsic datatype
+D) A machine learning library
+Correct Answer: A
+Explanation: Autograd is an automatic differentiation system that constructs a directed acyclic graph of a forward pass of a model.
+
+## MCQ 7
+Question: What is the chain rule?
+A) A method for computing model-wide gradients
+B) A method for computing model-wide forward passes
+C) A method for computing model-wide backward passes
+D) A method for computing model-wide tensors
+Correct Answer: A
+Explanation: The chain rule is used for automatic differentiation to compute model-wide gradients.
+
+## MCQ 8
+Question: What is SIMD?
+A) A type of GPU
+B) A type of CPU
+C) A method for transparent leveraging of SIMD units
+D) A type of tensor
+Correct Answer: A
+Explanation: PyTorch is capable of transparent leveraging of SIMD units, such as GPGPUs.
+
+## MCQ 9
+Question: What is Tesla Autopilot?
+A) A deep learning framework
+B) A machine learning library
+C) A commercial deep learning architecture built on top of PyTorch
+D) A type of GPU
+Correct Answer: A
+Explanation: Tesla Autopilot is a commercial deep learning architecture built on top of PyTorch.
+
+## MCQ 10
+Question: When was Torch written and released?
+A) 2001
+B) 2012
+C) 2018
+D) 2023
+Correct Answer: A
+Explanation: Torch was written and released in 2001.
+
+## MCQ 11
+Question: What is Torch7?
+A) A machine-learning library written in C++
+B) A deep learning framework
+C) An improved version of Torch
+D) A type of tensor
+Correct Answer: A
+Explanation: Torch was improved to Torch7 in 2012.
+
+## MCQ 12
+Question: When did development on Torch cease?
+A) 2001
+B) 2012
+C) 2018
+D) 2023
+Correct Answer: A
+Explanation: Development on Torch ceased in 2018.
+
+## MCQ 13
+Question: What is the Open Neural Network Exchange (ONNX) project?
+A) A machine learning library
+B) A deep learning framework
+C) A project for converting models between frameworks
+D) A type of tensor
+Correct Answer: A
+Explanation: The Open Neural Network Exchange (ONNX) project was created for converting models between frameworks.
+
+## MCQ 14
+Question: When was Caffe2 merged into PyTorch?
+A) 2017
+B) 2018
+C) 2022
+D) 2023
+Correct Answer: A
+Explanation: Caffe2 was merged into PyTorch at the end of March 2018.
+
+## MCQ 15
+Question: What is the PyTorch Foundation?
+A) A subsidiary of the Linux Foundation
+B) A machine learning library
+C) A deep learning framework
+D) A type of tensor
+Correct Answer: A
+Explanation: PyTorch will be governed by the independent PyTorch Foundation, a newly created subsidiary of the Linux Foundation.
+
+## MCQ 16
+Question: When was PyTorch 2.0 released?
+A) 15 March 2022
+B) 15 March 2023
+C) 15 March 2024
+D) 15 March 2025
+Correct Answer: A
+Explanation: PyTorch 2.0 was released on 15 March 2023.
+
+## MCQ 17
+Question: What is TorchDynamo?
+A) A Python-level compiler
+B) A machine learning library
+C) A deep learning framework
+D) A type of tensor
+Correct Answer: A
+Explanation: PyTorch 2.0 introduced TorchDynamo, a Python-level compiler.
